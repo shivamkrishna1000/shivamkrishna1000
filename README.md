@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a fourth-year undergraduate student at IIT (BHU) Varanasi.<br>
+I'm a fifth-year undergraduate student at IIT (BHU) Varanasi.<br>
 
 
 ## 🌐 Socials:
